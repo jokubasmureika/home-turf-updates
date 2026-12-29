@@ -1,0 +1,6 @@
+Home Turf uses:
+three.js (MIT, three.js authors)
+TensorFlow.js (Apache 2.0, Google)
+MoveNet Lightning body model (Apache 2.0, Google; converted model from vladmandic/human, MIT)
+Saira and Saira Condensed fonts (SIL Open Font License 1.1, Omnibus-Type)
+Guns, sounds and music were made for this game.

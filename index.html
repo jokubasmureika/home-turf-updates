@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home Turf</title>
+<meta name="claude:search" content="Playable menu of Home Turf, a black and white AR house shooter. The player turns, fires and reloads realistic 3D guns, buys guns, skins and hit effects with shards, sets up a party and picks match rules. Landscape game app.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="app.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Home Turf"><meta name="theme-color" content="#0a0a0a"><meta name="description" content="Home Turf, a shooter you play at home with your phone camera."><meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css?v=16">
+</head>
+<body>
+<div id="root">
+<video id="cam" playsinline muted aria-hidden="true"></video>
+<div id="slab" aria-hidden="true"></div><div id="stripe" aria-hidden="true"></div>
+<canvas id="gl" aria-hidden="true"></canvas><canvas id="fx" aria-hidden="true"></canvas>
+<main id="ui"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="boot"><div class="mark"><b>Home</b><b>Turf</b></div><div class="bar"><i></i></div><p id="bootmsg">Loading</p></div>
+<div id="white" aria-hidden="true"></div>
+</div>
+<script type="module" src="app.js?v=16"></script>
+</body>
+</html>
